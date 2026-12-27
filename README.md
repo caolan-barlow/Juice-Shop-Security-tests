@@ -24,7 +24,7 @@ Then open http://localhost:3000
 
 | # | Finding | Severity | OWASP Category | Report |
 |---|---------|----------|----------------|--------|
-| 01 | SQL injection in login (auth bypass) | Critical | A03: Injection | [Report](findings/01-login-admin-sqli.md) |
+| 01 | SQL injection in login (auth bypass) | Critical (9.8) | A03: Injection | [Report](findings/01-login-admin-sqli.md) |
 | 02 | View another user's basket | TBD | A01: Broken Access Control | _in progress_ |
 
 ## Automated Tests
@@ -32,6 +32,8 @@ Tests are written in C# / Reqnroll / Playwright and assert the *secure*
 behaviour (e.g. a user cannot access another user's basket). Against Juice
 Shop these tests fail by design, demonstrating the vulnerability. See the
 `JuiceShopSecurityTests` project.
+
+**Automated test:** _in progress — see Features/LoginSqlInjection.feature_
 
 ## Disclaimer
 All testing was performed against a local instance of OWASP Juice Shop,
